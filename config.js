@@ -69,7 +69,9 @@ module.exports = {
     allowedOrigins: [
       'https://sites.google.com',
       'https://sshskyler1020.github.io',
-      '.googleusercontent.com', // uncomment if your embed's real
+      '.googleusercontent.com', 
+      'googleusercontent.com' ,
+      // uncomment if your embed's real
       //                           // origin (see Render logs) is a
       //                           // googleusercontent.com subdomain
     ],
